@@ -18,8 +18,8 @@ const Contact = ({ pageInfo }: Props) => {
             Get in touch
           </h2>
           <p className="text-base text-gray-300 max-w-xl">
-            Open to onboarding, implementation, and e-commerce operations roles.
-            Remote.
+            Marketing and AI operations at SureDone. Always happy to talk
+            e-commerce, site performance, or accessibility.
           </p>
         </div>
         <div className="space-y-10 flex flex-col justify-center items-center">

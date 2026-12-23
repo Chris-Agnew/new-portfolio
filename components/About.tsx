@@ -1,6 +1,5 @@
 import { motion } from "framer-motion";
 import { PageInfo } from "../typings";
-import { ResumeDownload } from "./ResumeDownload";
 import Image from "next/image";
 import { urlFor } from "../sanity";
 
@@ -62,7 +61,6 @@ const About = ({ pageInfo }: Props) => {
           </div>
         </div>
       </motion.div>
-      <ResumeDownload />
     </>
   );
 };

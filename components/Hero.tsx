@@ -14,6 +14,7 @@ const Hero = ({ pageInfo }: Props) => {
     words: [
       `Hi, My Name is ${pageInfo?.name}`,
       "Shopify, Amazon & Walmart",
+      "Inbound marketing & SEO",
       "Catalog & product data",
       "Marketplace integrations",
       "Performance & accessibility",
